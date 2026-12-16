@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Practo visible browser BDD" data-provider-thread-count="2">
+  <test name="Find doctors near you">
+    <classes>
+      <class name="com.runner.FrameworkUnitTest"/>
+      <class name="com.runner.TestRunnerTestNG"/>
+    </classes>
+  </test>
+</suite>
